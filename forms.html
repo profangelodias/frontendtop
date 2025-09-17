@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário</title>
+<style>
+    #lblNome {
+        color: red;
+    }
+</style>
+
+</head>
+<body>
+    <h1>Formulário de aula</h1>
+
+    <form autocomplete="on" method="get" target="_blank">
+        <label for="id_nome" id="lblNome" >Nome: </label>
+        <input required pattern="[a-zA-ZÁ-ÿ\s ]+" title="Letras" type="text" name="nome" id="id_nome" placeholder="Aqui é o nome!"> <br>
+        <br>
+        <label for="idade_id">Idade: </label>
+        <input type="number" name="idade" id="idade_id">
+                <br>
+        <label for="email_id">E-mail: </label>
+        <input type="email" name="email" id="email_id">
+<br>
+        <input type="submit" value="Go go Power Ranger">
+
+    </form>
+
+</body>
+</html>
